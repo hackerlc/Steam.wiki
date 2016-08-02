@@ -24,3 +24,9 @@ rm steamcmd_linux.tar.gz
 +app_update 211820 validate  下载指定游戏     211820 游戏ID
 
 +quit 退出
+
+启动游戏服务器
+```
+cd /home/Steam/Starbound/linux64
+screen -S starbound -d -m ./starbound_server
+```
