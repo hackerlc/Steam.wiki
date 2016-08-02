@@ -25,7 +25,7 @@ rm steamcmd_linux.tar.gz
 
 +quit 退出
 
-启动游戏服务器
+## 启动游戏服务器
 ```
 cd /home/Steam/Starbound/linux64
 screen -S starbound -d -m ./starbound_server
