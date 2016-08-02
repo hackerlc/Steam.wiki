@@ -18,6 +18,9 @@ rm steamcmd_linux.tar.gz
 ./steamcmd.sh +login 用户名 密码 +force_install_dir /starbound/ +app_update 211820 validate +quit
 ```
 +login 用户名 密码   登录
+
 +force_install_dir /starbound/  创建下载文件夹
+
 +app_update 211820 validate  下载指定游戏     211820 游戏ID
+
 +quit 退出
